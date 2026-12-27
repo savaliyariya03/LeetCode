@@ -8,6 +8,7 @@
 | [0319-bulb-switcher](https://github.com/savaliyariya03/LeetCode/tree/master/0319-bulb-switcher) |
 | [1137-n-th-tribonacci-number](https://github.com/savaliyariya03/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1518-water-bottles](https://github.com/savaliyariya03/LeetCode/tree/master/1518-water-bottles) |
+| [3894-traffic-signal-color](https://github.com/savaliyariya03/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -20,6 +21,7 @@
 |  |
 | ------- |
 | [1518-water-bottles](https://github.com/savaliyariya03/LeetCode/tree/master/1518-water-bottles) |
+| [3894-traffic-signal-color](https://github.com/savaliyariya03/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -36,4 +38,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/savaliyariya03/LeetCode/tree/master/0319-bulb-switcher) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/savaliyariya03/LeetCode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->

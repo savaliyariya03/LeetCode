@@ -25,6 +25,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/savaliyariya03/LeetCode/tree/master/0011-container-with-most-water) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/savaliyariya03/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Sorting
 |  |
@@ -42,4 +43,12 @@
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/savaliyariya03/LeetCode/tree/master/3894-traffic-signal-color) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/savaliyariya03/LeetCode/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/savaliyariya03/LeetCode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->

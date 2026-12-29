@@ -26,6 +26,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/savaliyariya03/LeetCode/tree/master/0011-container-with-most-water) |
+| [0334-increasing-triplet-subsequence](https://github.com/savaliyariya03/LeetCode/tree/master/0334-increasing-triplet-subsequence) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/savaliyariya03/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Sorting
 |  |
@@ -51,4 +52,9 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/savaliyariya03/LeetCode/tree/master/0011-container-with-most-water) |
+| [0334-increasing-triplet-subsequence](https://github.com/savaliyariya03/LeetCode/tree/master/0334-increasing-triplet-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/savaliyariya03/LeetCode/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->

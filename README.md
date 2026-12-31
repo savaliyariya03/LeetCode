@@ -12,6 +12,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/savaliyariya03/LeetCode/tree/master/0053-maximum-subarray) |
 | [1137-n-th-tribonacci-number](https://github.com/savaliyariya03/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
 |  |
@@ -26,6 +27,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/savaliyariya03/LeetCode/tree/master/0011-container-with-most-water) |
+| [0053-maximum-subarray](https://github.com/savaliyariya03/LeetCode/tree/master/0053-maximum-subarray) |
 | [0334-increasing-triplet-subsequence](https://github.com/savaliyariya03/LeetCode/tree/master/0334-increasing-triplet-subsequence) |
 | [0540-single-element-in-a-sorted-array](https://github.com/savaliyariya03/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/savaliyariya03/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -62,4 +64,8 @@
 |  |
 | ------- |
 | [0540-single-element-in-a-sorted-array](https://github.com/savaliyariya03/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/savaliyariya03/LeetCode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
